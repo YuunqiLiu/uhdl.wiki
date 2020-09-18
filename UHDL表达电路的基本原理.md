@@ -74,7 +74,7 @@ endmodule
 
 在UHDL中,这个电路表达为如下结构：
 
-![avatar](./pic_基本原理/demo_结构.jpg)
+![avatar](./pic_basic_principle/demo_basic_principle.jpg)
 
 
 图中的圆形表示了具有名称的电路元素，包括了`Component`、`Input`、`Output`和`Wire`。分别对应了verilog中的`module`、`input`、`output`和`wire`。
