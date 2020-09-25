@@ -1,1 +1,1 @@
-* [Quick start](https://github.com/YuunqiLiu/uhdl/wiki/Quick-start)
+* [快速开始](https://raw.githubusercontent.com/wiki/YuunqiLiu/uhdl/Quick-Start.md)
