@@ -18,7 +18,7 @@ UHDL的最终产物是verilog，UHDL内部包含了大部分必要的检查，�
 简而言之，UHDL的最基本功能是替代verilog，描述一些仅依靠verilog难以描述的电路。它还有很多别的功能，请移步其它页面阅览。
 
 ## 安装
-从[https://github.com/YuunqiLiu/uhdl_core.git](https://github.com/YuunqiLiu/uhdl_core.git)获取源代码，将代码包改名为uhdl，并将源代码包添加到工程文件夹或`PYTONPATH`搜索目录下，并使用`import`语句导入uhdl库。
+从[https://github.com/YuunqiLiu/uhdl.git](https://github.com/YuunqiLiu/uhdl.git)获取源代码，并将源代码包添加到工程文件夹或`PYTONPATH`搜索目录下，并使用`import`语句导入uhdl库。
 ```
 from uhdl            import *
 ```

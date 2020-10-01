@@ -21,25 +21,25 @@
 | 左对齐 | UHDL函数 |UHDL操作符| Verilog操作符 |
 | :-----| ----: | -| :----: |
 | 单目运算符 | Not | | ! |
-||Inverse||~|
+||Inverse|~|~|
 ||SelfAnd||&|
 ||SelfOr||\||
 ||SelfXor||^|
 ||SelfXnor||^~|
-|双目运算符|Add||+|
-||Sub||-|
-||Mul||*|
+|双目运算符|Add|+|+|
+||Sub|-|-|
+||Mul|*|*|
 ||And||&|
 ||Or||\||
-||Greater||>|
-||Less||<|
-||Equal||=|
-||NotEqual||!=|
-||GreaterEqual||>=|
-||LessEqual||<=|
-||BitOr||\||
-||BitAnd||&|
-||BitXor||^|
+||Greater|>|>|
+||Less|<|<|
+||Equal|==|==|
+||NotEqual|!=|!=|
+||GreaterEqual|>=|>=|
+||LessEqual|<=|<=|
+||BitOr|\||\||
+||BitAnd|&|&|
+||BitXor|^|^|
 ||BitXnor||^~|
 |多目运算符|When(EmptyWhen)||if|
 ||Case||case|
