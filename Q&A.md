@@ -1,7 +1,7 @@
 （需要增加的新功能或需要写进guide的内容）
 
 Q：当UInt的位宽定义过大时，会卡住
-A：添加stdcell的功能
+\A：添加stdcell的功能
 
 Q：when().then().otherwise()多级嵌套可读性下降
 A：可用\分行，重新排版，或进行中间变量赋值
