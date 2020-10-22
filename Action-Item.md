@@ -79,3 +79,6 @@
 
 ## Perf Model
 ### uvm<->sc 初步demo的建立
+
+## RegGenerator在UHDL中使用
+为寄存器添加read、write各种方法，在生成verilog之前获取设计内容
