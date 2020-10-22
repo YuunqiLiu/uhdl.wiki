@@ -82,3 +82,4 @@
 
 ## RegGenerator在UHDL中使用
 为寄存器添加read、write各种方法，在生成verilog之前获取设计内容
+reg在跨越很多hier或者harden边界的时候，通常来讲需要的是线尽量少，所以需要一个串行化
